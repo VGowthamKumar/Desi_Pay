@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>DesiPay - Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">D</div>
+                <h2>DesiPay</h2>
+            </div>
+            <nav>
+                <a href="dashboard.html">🏠 Dashboard</a>
+                <a href="payment.html">💸 Payments</a>
+                <a href="history.html">🧾 History</a>
+                <a class="active">👤 Profile</a>
+                <a>⚙ Settings</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>My Profile</h1>
+                <div class="avatar-sm">G</div>
+            </header>
+
+            <div class="grid">
+                <section class="profile-card">
+                    <div class="avatar-lg">G</div>
+                    <h2>Gowtham Kumar</h2>
+                    <p>gowtham@desipay</p>
+                    <button>Change Photo</button>
+
+                    <div class="stats">
+                        <div>
+                            <h3>248</h3><span>Transactions</span>
+                        </div>
+                        <div>
+                            <h3>₹25.4K</h3><span>Balance</span>
+                        </div>
+                        <div>
+                            <h3>4</h3><span>Banks</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="details">
+                    <h2>Personal Information</h2>
+
+                    <div class="form-grid">
+                        <div>
+                            <label>First Name</label>
+                            <input value="Gowtham">
+                        </div>
+
+                        <div>
+                            <label>Last Name</label>
+                            <input value="Kumar">
+                        </div>
+
+                        <div>
+                            <label>Mobile</label>
+                            <input value="9876543210">
+                        </div>
+
+                        <div>
+                            <label>Email</label>
+                            <input value="gowtham@email.com">
+                        </div>
+
+                        <div>
+                            <label>UPI ID</label>
+                            <input value="gowtham@desipay">
+                        </div>
+
+                        <div>
+                            <label>City</label>
+                            <input value="Anantapur">
+                        </div>
+
+                        <div class="full">
+                            <label>Address</label>
+                            <textarea rows="4">Andhra Pradesh</textarea>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="save">Save Changes</button>
+                        <button class="cancel">Cancel</button>
+                    </div>
+                </section>
+            </div>
+
+            <div class="bottom-grid">
+                <section class="panel">
+                    <h2>Linked Bank Accounts</h2>
+                    <div class="bank">
+                        <div><strong>SBI</strong>
+                            <p>**** 4587</p>
+                        </div>
+                        <span class="primary">Primary</span>
+                    </div>
+                    <div class="bank">
+                        <div><strong>HDFC Bank</strong>
+                            <p>**** 9221</p>
+                        </div>
+                        <button class="small">Manage</button>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <h2>Security & Preferences</h2>
+                    <div class="setting"><span>Biometric Login</span><label class="switch"><input
+                                type="checkbox"><span></span></label></div>
+                    <div class="setting"><span>App Notifications</span><label class="switch"><input type="checkbox"
+                                checked><span></span></label></div>
+                    <div class="setting"><span>Dark Theme</span><label class="switch"><input
+                                type="checkbox"><span></span></label></div>
+                    <button class="logout">Logout</button>
+                </section>
+            </div>
+
+        </main>
+    </div>
+    <script src="./js/profile.js"></script>
+</body>
+
+</html>

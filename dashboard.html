@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>DesiPay Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">D</div>
+                <h2>DesiPay</h2>
+            </div>
+            <nav>
+                <a class="active">🏠 Dashboard</a>
+                <a href="payment.html">💸 Payments</a>
+                <a href="history.html">🧾 History</a>
+                <a href="profile.html">👤 Profile</a>
+                <a>⚙ Settings</a>
+            </nav>
+            <div class="upgrade">
+                <h3>Premium</h3>
+                <p>Enjoy unlimited transfers.</p>
+                <button>Upgrade</button>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header>
+                <div>
+                    <h1>Hello, Gowtham 👋</h1>
+                    <p>Welcome back to DesiPay</p>
+                </div>
+                <div class="icons">
+                    <span>🔔</span>
+                    <div class="avatar">G</div>
+                </div>
+            </header>
+
+            <section class="balance">
+                <div>
+                    <p>Available Balance</p>
+                    <h2 id="balance">₹0</h2>
+                    <span id="upiId"></span>
+                </div>
+                <button>Add Money</button>
+            </section>
+
+            <section class="quick">
+                <div class="card">💸<h3>Send</h3>
+                </div>
+                <div class="card">📥<h3>Receive</h3>
+                </div>
+                <div class="card">📱<h3>Scan QR</h3>
+                </div>
+                <div class="card">🏦<h3>Bank</h3>
+                </div>
+            </section>
+
+            <div class="grid">
+                <section class="contacts panel">
+                    <div class="title">
+                        <h3>Recent Contacts</h3><a>View All</a>
+                    </div>
+                    <div class="people">
+                        <div>
+                            <div class="circle">R</div>
+                            <p>Rohith</p>
+                        </div>
+                        <div>
+                            <div class="circle">K</div>
+                            <p>Kiran</p>
+                        </div>
+                        <div>
+                            <div class="circle">A</div>
+                            <p>Anil</p>
+                        </div>
+                        <div>
+                            <div class="circle">P</div>
+                            <p>Priya</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="stats panel">
+                    <h3>This Month</h3>
+                    <div class="stat"><span>Money Sent</span><strong>₹18,240</strong></div>
+                    <div class="stat"><span>Money Received</span><strong>₹24,980</strong></div>
+                    <div class="stat"><span>Transactions</span><strong>86</strong></div>
+                </section>
+            </div>
+
+            <section class="panel">
+                <div class="title">
+                    <h3>Recent Transactions</h3><a>See More</a>
+                </div>
+                <table>
+                    <tr>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                    <tr>
+                        <td>Rohith</td>
+                        <td>Sent</td>
+                        <td class="red">-₹500</td>
+                        <td><span class="ok">Success</span></td>
+                    </tr>
+                    <tr>
+                        <td>Kiran</td>
+                        <td>Received</td>
+                        <td class="green">+₹1,200</td>
+                        <td><span class="ok">Success</span></td>
+                    </tr>
+                    <tr>
+                        <td>Electricity</td>
+                        <td>Bill</td>
+                        <td class="red">-₹950</td>
+                        <td><span class="ok">Paid</span></td>
+                    </tr>
+                    <tr>
+                        <td>Salary</td>
+                        <td>Credit</td>
+                        <td class="green">+₹40,000</td>
+                        <td><span class="ok">Completed</span></td>
+                    </tr>
+                </table>
+            </section>
+
+        </main>
+    </div>
+    <script src="./js/dashboard.js"></script>
+</body>
+
+</html>

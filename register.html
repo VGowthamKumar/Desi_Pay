@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>DesiPay - Register</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="card">
+            <div class="header">
+                <div class="logo">D</div>
+                <div>
+                    <h1>Create Your DesiPay Account</h1>
+                    <p>Secure UPI payments start here.</p>
+                </div>
+            </div>
+
+            <form class="grid">
+                <div class="field"><label>First Name</label><input type="text"></div>
+                <div class="field"><label>Last Name</label><input type="text"></div>
+
+                <div class="field"><label>Mobile Number</label><input type="tel"></div>
+                <div class="field"><label>Email Address</label><input type="email"></div>
+
+                <div class="field"><label>UPI ID</label><input type="text" placeholder="yourname@desipay"></div>
+                <div class="field"><label>Bank Name</label>
+                    <select>
+                        <option>Select Bank</option>
+                        <option>SBI</option>
+                        <option>HDFC</option>
+                        <option>ICICI</option>
+                        <option>Axis</option>
+                    </select>
+                </div>
+
+                <div class="field"><label>Password</label><input type="password"></div>
+                <div class="field"><label>Confirm Password</label><input type="password"></div>
+
+                <div class="field full">
+                    <label>Address</label>
+                    <textarea rows="4"></textarea>
+                </div>
+
+                <div class="field full terms">
+                    <label><input type="checkbox"> I agree to the Terms & Conditions.</label>
+                </div>
+
+                <div class="field full">
+                    <button type="button">Create Account</button>
+                </div>
+            </form>
+
+            <p class="login">Already have an account? <a href="index.html">Login</a></p>
+
+        </div>
+    </div>
+    <script src="./js/register.js"></script>
+</body>
+
+</html>

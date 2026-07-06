@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>DesiPay - Send Money</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/payment.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <aside class="sidebar">
+            <div class="logo"><span>D</span>
+                <h2>DesiPay</h2>
+            </div>
+            <nav>
+                <a href="dashboard.html">🏠 Dashboard</a>
+                <a class="active">💸 Payments</a>
+                <a href="history.html">🧾 History</a>
+                <a href="profile.html">👤 Profile</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <div>
+                    <h1>Send Money</h1>
+                    <p>Transfer instantly using UPI</p>
+                </div>
+                <!-- <div class="profile">G</div> -->
+            </header>
+
+            <div class="grid">
+                <section class="panel">
+                    <h3>Find Recipient</h3>
+                    <input type="search" placeholder="Search by name or UPI ID">
+
+                    <div class="contacts">
+
+                        <div class="contact">
+                            <div class="avatar">R</div>
+                            <div>
+                                <b>Rauf</b>
+                                <span>rauf@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">B</div>
+                            <div>
+                                <b>Banu</b>
+                                <span>banu@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">A</div>
+                            <div>
+                                <b>Adarsh</b>
+                                <span>adarsh@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">V</div>
+                            <div>
+                                <b>Vikas</b>
+                                <span>vikas@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">L</div>
+                            <div>
+                                <b>Lakshminarayana</b>
+                                <span>lakshmi@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">S</div>
+                            <div>
+                                <b>Sanket</b>
+                                <span>sanket@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">E</div>
+                            <div>
+                                <b>Yashwanth</b>
+                                <span>yashwanth@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">S</div>
+                            <div>
+                                <b>Surya</b>
+                                <span>surya@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">G</div>
+                            <div>
+                                <b>Goutham</b>
+                                <span>goutham@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                        <div class="contact">
+                            <div class="avatar">R</div>
+                            <div>
+                                <b>Rohit</b>
+                                <span>rohit@upi</span>
+                            </div>
+                            <button>Select</button>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <h3>Payment Details</h3>
+
+                    <label>Recipient</label>
+                    <input type="text" placeholder="Selected user">
+
+                    <label>Amount</label>
+                    <input type="number" placeholder="₹ 0.00">
+
+                    <label>Note</label>
+                    <textarea rows="4" placeholder="Payment note"></textarea>
+
+                    <button class="pay">Pay Now</button>
+                </section>
+            </div>
+
+            <div class="summary">
+                <div class="card">
+                    <h3>Payment Summary</h3>
+                    <p>Recipient <span>Rohith</span></p>
+                    <p>Transfer Fee <span>₹0</span></p>
+                    <p>Bank <span>SBI</span></p>
+                    <hr>
+                    <h2>Total <span>₹500</span></h2>
+                </div>
+
+                <div class="card success">
+                    <div class="tick">✓</div>
+                    <h3>Payment Successful</h3>
+                    <p>Your transaction will appear in history.</p>
+                    <button>Done</button>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <script src="./js/payment.js"></script>
+</body>
+
+</html>

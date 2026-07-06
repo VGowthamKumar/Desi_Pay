@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>DesiPay - Transaction History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/history.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">D</div>
+                <h2>DesiPay</h2>
+            </div>
+            <nav>
+                <a href="dashboard.html">🏠 Dashboard</a>
+                <a href="payment.html">💸 Payments</a>
+                <a class="active">🧾 History</a>
+                <a href="profile.html">👤 Profile</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <div>
+                    <h1>Transaction History</h1>
+                    <p>Track every payment made through DesiPay</p>
+                </div>
+                <!-- <div class="user">G</div> -->
+            </header>
+
+            <section class="summary">
+                <div class="box">
+                    <h3>Total Sent</h3>
+                    <h2>₹58,420</h2>
+                </div>
+                <div class="box">
+                    <h3>Total Received</h3>
+                    <h2>₹72,180</h2>
+                </div>
+                <div class="box">
+                    <h3>This Month</h3>
+                    <h2>148</h2>
+                </div>
+            </section>
+
+            <section class="toolbar">
+                <input type="search" placeholder="Search by name, UPI ID or Txn ID">
+                <select>
+                    <option>All Transactions</option>
+                    <option>Sent</option>
+                    <option>Received</option>
+                    <option>Pending</option>
+                </select>
+                <button>Export</button>
+            </section>
+
+            <section class="list">
+                <div class="item">
+                    <div class="icon sent">↑</div>
+                    <div class="info">
+                        <h3>Sent to Rohith</h3>
+                        <p>Txn ID: DP100248 • Today, 10:45 AM</p>
+                    </div>
+                    <div class="amount red">- ₹500</div>
+                    <div class="status success">Success</div>
+                </div>
+
+                <div class="item">
+                    <div class="icon recv">↓</div>
+                    <div class="info">
+                        <h3>Received from Kiran</h3>
+                        <p>Txn ID: DP100247 • Today, 09:10 AM</p>
+                    </div>
+                    <div class="amount green">+ ₹1,200</div>
+                    <div class="status success">Received</div>
+                </div>
+
+                <div class="item">
+                    <div class="icon bill">⚡</div>
+                    <div class="info">
+                        <h3>Electricity Bill</h3>
+                        <p>Txn ID: DP100240 • Yesterday</p>
+                    </div>
+                    <div class="amount red">- ₹950</div>
+                    <div class="status paid">Paid</div>
+                </div>
+
+                <div class="item">
+                    <div class="icon pending">⏳</div>
+                    <div class="info">
+                        <h3>Sent to Priya</h3>
+                        <p>Txn ID: DP100235 • Yesterday</p>
+                    </div>
+                    <div class="amount red">- ₹300</div>
+                    <div class="status wait">Pending</div>
+                </div>
+            </section>
+
+            <div class="pagination">
+                <button>← Previous</button>
+                <span>1</span><span class="current">2</span><span>3</span>
+                <button>Next →</button>
+            </div>
+
+        </main>
+    </div>
+    <script src="./js/history.js"></script>
+</body>
+
+</html>
